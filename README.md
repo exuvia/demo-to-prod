@@ -2,7 +2,7 @@
 
 > **"It works in the demo… and other lies we tell ourselves."**
 
-A deliberately flawed clinic scheduling app on production engineering judgment.
+A deliberately flawed clinic scheduling app on taking a web app from demo to production.
 
 ---
 
