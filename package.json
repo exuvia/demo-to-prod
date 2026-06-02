@@ -1,0 +1,16 @@
+{
+  "name": "demo-to-prod",
+  "version": "1.0.0",
+  "description": "It works in the demo… and other lies we tell ourselves.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node scripts/seed.js",
+    "seed:big": "node scripts/seed.js --big",
+    "verify": "node --experimental-sqlite solutions/verify.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
